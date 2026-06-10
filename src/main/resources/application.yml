@@ -23,7 +23,7 @@ spring:
       path: /h2-console
 
 server:
-  port: 8099
+  port: ${PORT:8099}
 
 membership:
   tier-evaluation:
